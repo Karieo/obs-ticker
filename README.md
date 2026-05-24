@@ -45,6 +45,7 @@ const TICKER_CONFIG = {
   currentTopic: "Today's project: painting Space Marines",
   schedule: "Live every Tue & Thu at 7PM CT",
   messages: [ ... ],
+  twitch:    "miniforgedad",
   youtube:   "@miniforgedad",
   instagram: "@miniforgedad",
   patreon:   "patreon.com/miniforgedad",
@@ -61,6 +62,7 @@ const TICKER_CONFIG = {
 |`currentTopic`    |What you’re working on today. Set to `""` to hide.    |
 |`schedule`        |Your stream schedule. Set to `""` to hide.            |
 |`messages`        |Array of custom messages. Add or remove lines freely. |
+|`twitch`          |Your Twitch username. Set to `""` to hide.            |
 |`youtube`         |Your YouTube handle. Set to `""` to hide.             |
 |`instagram`       |Your Instagram handle. Set to `""` to hide.           |
 |`patreon`         |Your Patreon URL. Set to `""` to hide.                |

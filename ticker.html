@@ -164,6 +164,7 @@
     ],
 
     // Socials — set any to "" to hide
+    twitch:    "miniforgedad",
     youtube:   "@miniforgedad",
     instagram: "@miniforgedad",
     patreon:   "patreon.com/miniforgedad",
@@ -192,6 +193,7 @@
     if (TICKER_CONFIG.currentTopic) items.push('🎮 Now: ' + TICKER_CONFIG.currentTopic);
     if (TICKER_CONFIG.schedule)     items.push('📅 ' + TICKER_CONFIG.schedule);
     TICKER_CONFIG.messages.forEach(m => { if (m) items.push(m); });
+    if (TICKER_CONFIG.twitch)       items.push('💜 Twitch: twitch.tv/' + TICKER_CONFIG.twitch + ' — follow so you never miss a stream!');
     if (TICKER_CONFIG.youtube)      items.push('▶ YouTube: ' + TICKER_CONFIG.youtube + ' — subscribe for more content!');
     if (TICKER_CONFIG.instagram)    items.push('📸 Instagram: ' + TICKER_CONFIG.instagram + ' — follow for behind the scenes');
     if (TICKER_CONFIG.patreon)      items.push('🎗 Support on Patreon: ' + TICKER_CONFIG.patreon);
